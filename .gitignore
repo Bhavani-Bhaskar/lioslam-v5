@@ -1,3 +1,7 @@
 *.pdf
 *.pptx
 *.docx
+.pytest_cache
+
+# Python cache
+__pycache__/
